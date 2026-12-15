@@ -7,12 +7,12 @@ import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import sex.ultrio.armsssss.UltriosArmsAddons;
+import sex.ultrio.armsssss.UltriosArmsssss;
 
 public class CreativeTabRegistry {
 	public static final DeferredRegister<CreativeModeTab> TAB = DeferredRegister.create(
 			BuiltInRegistries.CREATIVE_MODE_TAB,
-			UltriosArmsAddons.MODID
+			UltriosArmsssss.MODID
 	);
 
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CREATIVE_MODE_TAB = TAB.register(
