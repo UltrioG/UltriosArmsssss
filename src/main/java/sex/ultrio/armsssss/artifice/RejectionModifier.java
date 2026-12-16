@@ -1,4 +1,4 @@
-package sex.ultrio.armsssss.modifier;
+package sex.ultrio.armsssss.artifice;
 
 import io.redspace.irons_artifice.data.ShotComponentMap;
 import io.redspace.irons_artifice.data.ShotComponents;

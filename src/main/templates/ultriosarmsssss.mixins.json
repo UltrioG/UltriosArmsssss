@@ -2,7 +2,11 @@
   "required": true,
   "package": "sex.ultrio.armsssss.mixin",
   "client": [
-    "AllowNegativeBlowbackMixin"
+    "AllowNegativeBlowbackMixin",
+    "BeltFedGuiMixin"
+  ],
+  "mixins": [
+    "GunplayMixin"
   ],
   "mixinextras": {"minVersion": "0.5.5"}
 }
