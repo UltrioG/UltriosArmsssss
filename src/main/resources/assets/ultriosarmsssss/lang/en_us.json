@@ -4,7 +4,7 @@
   "ultrioarmsssss.modifiers.rejection": "Reverses blowback.",
 
   "item.ultriosarmsssss.rejection_modifier": "Rejection Modifier",
-  "item.ultriosarmsssss.rapid_fire_rotary_barrel_firearm": "RBFRBF",
+  "item.ultriosarmsssss.rapid_belt_fed_rotary_barrel_firearm": "RBFRBF",
 
-  "ultriosarmsssss.item.rfrbf.tooltip": "Rapid Belt Fed Rotary Barrel Firearm"
+  "ultriosarmsssss.item.rbfrbf.tooltip": "Rapid Belt Fed Rotary Barrel Firearm"
 }

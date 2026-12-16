@@ -29,14 +29,14 @@ public class ItemRegistry {
 			"rejection_modifier",
 			(properties) -> new ModifierItem(properties.stacksTo(1), new RejectionModifier())
 	);
-	public static final DeferredItem<BeltFedGunItem> RAPID_FIRE_ROTARY_BARREL_FIREARM = ITEMS.registerItem(
-			"rapid_fire_rotary_barrel_firearm",
+	public static final DeferredItem<BeltFedGunItem> RAPID_BELT_FED_ROTARY_BARREL_FIREARM = ITEMS.registerItem(
+			"rapid_belt_fed_rotary_barrel_firearm",
 			(properties) -> new BeltFedGunItem(properties.stacksTo(1)
 					.attributes(ItemAttributeModifiers.builder()
 							.add(
 									Attributes.MOVEMENT_SPEED,
 									new AttributeModifier(
-											ResourceLocation.parse("ultrio:slow_down_rfrbf"),
+											ResourceLocation.parse("ultrio:slow_down_rbfrbf"),
 											-0.75,
 											AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL
 									),
@@ -45,7 +45,7 @@ public class ItemRegistry {
 							.add(
 									Attributes.GRAVITY,
 									new AttributeModifier(
-											ResourceLocation.parse("ultrio:heavy_rfrbf"),
+											ResourceLocation.parse("ultrio:heavy_rbfrbf"),
 											10,
 											AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL
 									),
@@ -54,7 +54,7 @@ public class ItemRegistry {
 							.add(
 									Attributes.KNOCKBACK_RESISTANCE,
 									new AttributeModifier(
-											ResourceLocation.parse("ultrio:no_knockback_rfrbf"),
+											ResourceLocation.parse("ultrio:no_knockback_rbfrbf"),
 											10,
 											AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL
 									),
@@ -65,7 +65,7 @@ public class ItemRegistry {
 					.component(
 							DataComponents.LORE,
 							new ItemLore(List.of(
-									Component.translatableWithFallback("ultriosarmsssss.item.rfrbf.tooltip", "Rapid Belt Fed Rotary Barrel Firearm").setStyle(Style.EMPTY).withStyle(ChatFormatting.DARK_GRAY)
+									Component.translatableWithFallback("ultriosarmsssss.item.rbfrbf.tooltip", "Rapid Belt Fed Rotary Barrel Firearm").setStyle(Style.EMPTY).withStyle(ChatFormatting.DARK_GRAY)
 							))
 					)
 					, Guns.RapidFireRotaryBarrelFirearm)
