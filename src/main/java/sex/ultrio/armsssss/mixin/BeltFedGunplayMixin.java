@@ -10,7 +10,6 @@ import io.redspace.irons_artifice.gun.ShotProfile;
 import io.redspace.irons_artifice.item.GunItem;
 import io.redspace.irons_artifice.item.GunplayManager;
 import io.redspace.irons_artifice.item.MagazineContents;
-import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -21,7 +20,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import sex.ultrio.armsssss.arms.BeltFedGunItem;
 
 @Mixin(GunplayManager.class)
-public class GunplayMixin {
+public class BeltFedGunplayMixin {
 	@Shadow
 	public static int countBullets(Player player) {
 		throw new UnsupportedOperationException("Implemented via mixin");
@@ -29,6 +28,11 @@ public class GunplayMixin {
 
 	@Shadow
 	private static void consumeBullets(Player player, int amount) {
+		throw new UnsupportedOperationException("Implemented via mixin");
+	}
+
+	@Shadow
+	private static boolean requiresAmmo(LivingEntity living) {
 		throw new UnsupportedOperationException("Implemented via mixin");
 	}
 
@@ -43,7 +47,7 @@ public class GunplayMixin {
 		if (!(gunItem instanceof BeltFedGunItem)) return true;
 		if (!(shooter instanceof Player shooterP)) return false;
 		AmmoEvent.Consume event = new AmmoEvent.Consume(shooter, profile, ammoToConsume);
-		if (countBullets(shooterP) >= ammoToConsume && !NeoForge.EVENT_BUS.post(event).isCanceled()) {
+		if (!(requiresAmmo(shooter)) && countBullets(shooterP) >= ammoToConsume && !NeoForge.EVENT_BUS.post(event).isCanceled()) {
 			consumeBullets(shooterP, ammoToConsume);
 		};
 		return magazine.count() > ammoToConsume;

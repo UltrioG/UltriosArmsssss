@@ -6,7 +6,7 @@
     "BeltFedGuiMixin"
   ],
   "mixins": [
-    "GunplayMixin"
+    "BeltFedGunplayMixin"
   ],
   "mixinextras": {"minVersion": "0.5.5"}
 }
