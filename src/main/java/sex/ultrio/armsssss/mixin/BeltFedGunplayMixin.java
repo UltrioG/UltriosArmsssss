@@ -47,7 +47,7 @@ public class BeltFedGunplayMixin {
 		if (!(gunItem instanceof BeltFedGunItem)) return true;
 		if (!(shooter instanceof Player shooterP)) return false;
 		AmmoEvent.Consume event = new AmmoEvent.Consume(shooter, profile, ammoToConsume);
-		if (!(requiresAmmo(shooter)) && countBullets(shooterP) >= ammoToConsume && !NeoForge.EVENT_BUS.post(event).isCanceled()) {
+		if (countBullets(shooterP) >= ammoToConsume && !NeoForge.EVENT_BUS.post(event).isCanceled()) {
 			consumeBullets(shooterP, ammoToConsume);
 		};
 		return magazine.count() > ammoToConsume;
