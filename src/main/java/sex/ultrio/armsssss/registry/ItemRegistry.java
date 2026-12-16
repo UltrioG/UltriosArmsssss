@@ -65,7 +65,7 @@ public class ItemRegistry {
 					.component(
 							DataComponents.LORE,
 							new ItemLore(List.of(
-									Component.translatableWithFallback("ultriosarmsssss.item.rfrbf.tooltip", "Rapid Fire Rotary Barrel Firearm.").setStyle(Style.EMPTY).withStyle(ChatFormatting.DARK_GRAY)
+									Component.translatableWithFallback("ultriosarmsssss.item.rfrbf.tooltip", "Rapid Belt Fed Rotary Barrel Firearm").setStyle(Style.EMPTY).withStyle(ChatFormatting.DARK_GRAY)
 							))
 					)
 					, Guns.RapidFireRotaryBarrelFirearm)
