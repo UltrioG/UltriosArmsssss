@@ -18,6 +18,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import sex.ultrio.armsssss.UltriosArmsssss;
 import sex.ultrio.armsssss.arms.BeltFedGunItem;
 import sex.ultrio.armsssss.arms.Guns;
+import sex.ultrio.armsssss.artifice.ExplosionModifier;
 import sex.ultrio.armsssss.artifice.RejectionModifier;
 
 import java.util.List;
