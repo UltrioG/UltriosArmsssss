@@ -29,6 +29,12 @@ public class ItemRegistry {
 			"rejection_modifier",
 			(properties) -> new ModifierItem(properties.stacksTo(1), new RejectionModifier())
 	);
+
+	public static final DeferredItem<ModifierItem> EXPLOSION_MODIFIER_ITEM = ITEMS.registerItem(
+			"explosion_modifier",
+			(properties) -> new ModifierItem(properties.stacksTo(1), new ExplosionModifier())
+	);
+
 	public static final DeferredItem<BeltFedGunItem> RAPID_BELT_FED_ROTARY_BARREL_FIREARM = ITEMS.registerItem(
 			"rapid_belt_fed_rotary_barrel_firearm",
 			(properties) -> new BeltFedGunItem(properties.stacksTo(1)

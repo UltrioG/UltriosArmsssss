@@ -12,5 +12,6 @@ public class ModItemModelProvider extends net.neoforged.neoforge.client.model.ge
 	@Override
 	public void registerModels() {
 		basicItem(ItemRegistry.REJECTION_MODIFIER_ITEM.get());
+		basicItem(ItemRegistry.EXPLOSION_MODIFIER_ITEM.get());
 	}
 }

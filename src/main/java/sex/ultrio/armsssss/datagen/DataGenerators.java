@@ -30,5 +30,10 @@ public class DataGenerators {
 				event.includeClient(),
 				new ModItemModelProvider(output, UltriosArmsssss.MODID, existingFileHelper)
 		);
+
+		generator.addProvider(
+				event.includeServer(),
+				new ModDatapackProvider(output, lookupProvider)
+		);
 	}
 }
