@@ -34,7 +34,7 @@ public class ExplosionModifier implements GunModifier {
 					null,
 					null,
 					null,
-					shooter.getX() + offset.x, shooter.getY() + offset.y, shooter.getZ() + offset.z,
+					shooter.getX() + offset.x, shooter.getY() + offset.y + (double) shooter.getEyeHeight(), shooter.getZ() + offset.z,
 					5.0F,
 					false,
 					Level.ExplosionInteraction.TNT
