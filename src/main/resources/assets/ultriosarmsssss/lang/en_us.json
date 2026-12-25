@@ -6,7 +6,10 @@
   "item.ultriosarmsssss.rejection_modifier": "Rejection Modifier",
   "item.ultriosarmsssss.rapid_belt_fed_rotary_barrel_firearm": "RBFRBF",
   "item.ultriosarmsssss.explosion_modifier": "Explosion Modifier",
+  "item.ultriosarmsssss.pulverization_modifier": "High-Velocity Pulverization Modifier",
 
   "ultriosarmsssss.item.rbfrbf.tooltip": "Rapid Belt Fed Rotary Barrel Firearm"
   "ultrioarmsssss.modifiers.explosion": "Explodes."
+  "ultrioarmsssss.modifiers.explosion": "Explodes.",
+  "ultrioarmsssss.modifiers.limited_use": "Limited use!"
 }

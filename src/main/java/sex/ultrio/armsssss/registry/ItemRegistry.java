@@ -18,8 +18,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import sex.ultrio.armsssss.UltriosArmsssss;
 import sex.ultrio.armsssss.arms.BeltFedGunItem;
 import sex.ultrio.armsssss.arms.Guns;
-import sex.ultrio.armsssss.artifice.ExplosionModifier;
-import sex.ultrio.armsssss.artifice.RejectionModifier;
+import sex.ultrio.armsssss.artifice.*;
 
 import java.util.List;
 
@@ -29,6 +28,11 @@ public class ItemRegistry {
 	public static final DeferredItem<ModifierItem> REJECTION_MODIFIER_ITEM = ITEMS.registerItem(
 			"rejection_modifier",
 			(properties) -> new ModifierItem(properties.stacksTo(1), new RejectionModifier())
+	);
+
+	public static final DeferredItem<ModifierItem> PULVERIZATION_MODIFIER_ITEM = ITEMS.registerItem(
+			"pulverization_modifier",
+			(properties) -> new LimitedUseModifierItem(properties.stacksTo(1).durability(1), new PulverizationModifier())
 	);
 
 	public static final DeferredItem<ModifierItem> EXPLOSION_MODIFIER_ITEM = ITEMS.registerItem(

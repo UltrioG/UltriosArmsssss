@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "W": {
+      "item": "irons_artifice:wind_chamber_modifier"
+    }
+  },
+  "pattern": [
+    " C ",
+    " WC",
+    "B  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "ultriosarmsssss:rejection_modifier"
+  }
+}

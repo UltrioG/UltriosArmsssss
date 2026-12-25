@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultriosarmsssss:rejection_modifier"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wind_chamber": {
+      "conditions": {
+        "items": [
+          {
+            "items": "irons_artifice:wind_chamber_modifier"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wind_chamber"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultriosarmsssss:rejection_modifier"
+    ]
+  }
+}
