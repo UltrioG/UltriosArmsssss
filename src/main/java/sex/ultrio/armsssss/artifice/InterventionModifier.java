@@ -72,15 +72,15 @@ public class InterventionModifier implements GunModifier {
 		);
 		builder.accept(
 				Component.translatableWithFallback(
-								"ultrioarmsssss.modifiers.intervention_downside2",
-								"Bonus damage does not apply while on ground"
+								"ultrioarmsssss.modifiers.intervention_downside3",
+								"-25% Damage while scoped"
 						)
 						.withStyle(ChatFormatting.RED)
 		);
 		builder.accept(
 				Component.translatableWithFallback(
-								"ultrioarmsssss.modifiers.intervention_downside3",
-								"-25% Damage while scoped"
+								"ultrioarmsssss.modifiers.intervention_downside2",
+								"Bonus damage does not apply while on ground"
 						)
 						.withStyle(ChatFormatting.RED)
 		);

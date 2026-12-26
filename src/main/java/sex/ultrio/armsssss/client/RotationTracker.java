@@ -10,8 +10,6 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.entity.living.LivingEquipmentChangeEvent;
 import net.neoforged.neoforge.event.tick.LevelTickEvent;
-import net.neoforged.neoforge.event.tick.PlayerTickEvent;
-import sex.ultrio.armsssss.UltriosArmsssss;
 import sex.ultrio.armsssss.registry.AttachmentTypeRegistry;
 import sex.ultrio.armsssss.registry.ItemRegistry;
 
