@@ -12,4 +12,9 @@
   "ultrioarmsssss.modifiers.explosion": "Explodes."
   "ultrioarmsssss.modifiers.explosion": "Explodes.",
   "ultrioarmsssss.modifiers.limited_use": "Limited use!"
+  "ultrioarmsssss.modifiers.limited_use": "Limited use!",
+  "ultrioarmsssss.modifiers.intervention": "+75% Damage per Revolution while in the air",
+  "ultrioarmsssss.modifiers.intervention_downside": "-25% Damage",
+  "ultrioarmsssss.modifiers.intervention_downside2": "Bonus damage does not apply while on ground",
+  "ultrioarmsssss.modifiers.intervention_downside3": "-25% Damage while scoped"
 }

@@ -35,6 +35,11 @@ public class ItemRegistry {
 			(properties) -> new LimitedUseModifierItem(properties.stacksTo(1).durability(1), new PulverizationModifier())
 	);
 
+	public static final DeferredItem<ModifierItem> INTERVENTION_MODIFIER = ITEMS.registerItem(
+			"intervention_modifier",
+			(properties) -> new ModifierItem(properties.stacksTo(1), new InterventionModifier())
+	);
+
 	public static final DeferredItem<ModifierItem> EXPLOSION_MODIFIER_ITEM = ITEMS.registerItem(
 			"explosion_modifier",
 			(properties) -> new ModifierItem(properties.stacksTo(1), new ExplosionModifier())

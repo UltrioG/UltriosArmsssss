@@ -154,9 +154,12 @@ dependencies {
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
 
     implementation "maven.modrinth:yOy4oSzi:ulTMIOdu"   // Iron's arms
-    implementation "dev.emi:emi-neoforge:1.1.24+1.21.1" // EMI (Because I don't wanna use the vanilla inventory)
+    localRuntime "dev.emi:emi-neoforge:1.1.24+1.21.1" // EMI (Because I don't wanna use the vanilla inventory)
     implementation "maven.modrinth:8BmcQJ2H:k7D9pAsm"   // Geckolib
     implementation "maven.modrinth:9nfaJPtX:26w23ufT"   // Iron's lib
+
+    localRuntime "maven.modrinth:Adega8YN:DldwQTMc"     // MmmMmmMmmMmm
+    localRuntime "maven.modrinth:twkfQtEc:vTcxyqHZ"     // MoonlightLib
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

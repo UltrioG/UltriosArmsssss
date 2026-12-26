@@ -7,6 +7,7 @@ import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.ModContainer;
+import sex.ultrio.armsssss.registry.AttachmentTypeRegistry;
 import sex.ultrio.armsssss.registry.CreativeTabRegistry;
 import sex.ultrio.armsssss.registry.ItemRegistry;
 
@@ -23,5 +24,6 @@ public class UltriosArmsssss {
     public UltriosArmsssss(IEventBus modEventBus, ModContainer modContainer) {
         ItemRegistry.register(modEventBus);
         CreativeTabRegistry.register(modEventBus);
+        AttachmentTypeRegistry.register(modEventBus);
     }
 }
