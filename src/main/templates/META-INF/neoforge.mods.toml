@@ -32,6 +32,8 @@ authors="Ultrio"
 # The description text for the mod (multi line!) (#mandatory)
 description='''
 Ultrio's mod to add more guns and modifiers to Iron's Arms n' Artifice
+
+Credits to Hydraxous (https://hydraxous.github.io) for the template on the Intervention Modifier logic (https://github.com/Hydraxous/UltraFunGuns/blob/master/Components/Weapons/Tricksniper/Tricksniper.cs#L142)
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
